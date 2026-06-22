@@ -1,0 +1,42 @@
+[
+  {
+    "description": "Coffee",
+    "amount": 4.5,
+    "category": "food"
+  },
+  {
+    "description": "AWS bill",
+    "amount": 12.0,
+    "category": "tech"
+  },
+  {
+    "description": "Notebook",
+    "amount": 3.99,
+    "category": "supplies"
+  },
+  {
+    "description": "Lunch",
+    "amount": 15.0,
+    "category": "food"
+  },
+  {
+    "description": "Coffee",
+    "amount": 4.5,
+    "category": "food"
+  },
+  {
+    "description": "AWS bill",
+    "amount": 12.0,
+    "category": "tech"
+  },
+  {
+    "description": "Notebook",
+    "amount": 3.99,
+    "category": "supplies"
+  },
+  {
+    "description": "Lunch",
+    "amount": 15.0,
+    "category": "food"
+  }
+]
